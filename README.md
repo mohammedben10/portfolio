@@ -1,13 +1,15 @@
 # Mohammed Benkharraz — Portfolio
 
-A responsive, static portfolio for Mohammed Benkharraz, featuring four independently built data engineering, AI, and backend projects.
+A responsive static portfolio for Mohammed Benkharraz, featuring independently authored data engineering and AI projects, an academic analytics benchmark, professional experience, and a downloadable CV.
 
 ## Local preview
 
-Open `index.html` in a browser, or serve this directory with any static file server. There are no build dependencies.
+Open `index.html` in a browser or serve the repository with any static file server. There are no build dependencies.
+
+## Project visuals
+
+Architecture diagrams are clearly labeled where authentic running-application screenshots are not available. The Analytics Engine visual is an output from an executed notebook; it is not presented as a hosted application.
 
 ## Deployment
 
 GitHub Actions deploys the site to GitHub Pages when changes are pushed to `main` or `mohammedben10-portfolio-site`. The workflow also supports manual runs.
-
-The project cards link to their source repositories. Their visuals are original architecture diagrams based on each repository's documentation; the featured repositories did not contain screenshots. Personal phone and email details and the CV document are intentionally not published.
