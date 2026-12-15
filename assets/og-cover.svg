@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111512"/><stop offset="1" stop-color="#1b241b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d8ff75" stop-opacity=".18"/><stop offset="1" stop-color="#d8ff75" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="930" cy="305" r="360" fill="url(#glow)"/>
+  <g fill="none" stroke="#d8ff75" stroke-opacity=".48">
+    <path d="m700 200 140 90 125-110 110 120"/><path d="m700 200 70 200 195-110 110 120"/>
+    <path d="m840 290 125 110 110-100"/><path d="m770 400 85-90 110 100"/>
+  </g>
+  <g fill="#111512" stroke="#d8ff75" stroke-width="3"><circle cx="700" cy="200" r="8"/><circle cx="840" cy="290" r="10"/><circle cx="965" cy="180" r="8"/><circle cx="1075" cy="300" r="8"/><circle cx="770" cy="400" r="7"/><circle cx="965" cy="400" r="7"/></g>
+  <text x="90" y="96" fill="#9da69c" font-family="monospace" font-size="17" letter-spacing="3">DATA ENGINEERING / AI / BACKEND</text>
+  <text x="86" y="290" fill="#f0f3eb" font-family="Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="-4">Mohammed</text>
+  <text x="86" y="382" fill="#f0f3eb" font-family="Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="-4">Benkharraz</text>
+  <text x="90" y="454" fill="#d8ff75" font-family="Arial, sans-serif" font-size="28">Turning data into decisions.</text>
+  <text x="90" y="568" fill="#899387" font-family="monospace" font-size="15" letter-spacing="2">AGADIR, MOROCCO  ·  2026</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17221b"/><stop offset="1" stop-color="#101512"/></linearGradient>
+    <linearGradient id="wire"><stop stop-color="#d8ff75" stop-opacity=".18"/><stop offset=".5" stop-color="#d8ff75" stop-opacity=".8"/><stop offset="1" stop-color="#72d8bd" stop-opacity=".4"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><rect width="1000" height="520" fill="url(#grid)"/>
+  <text x="50" y="58" fill="#9aa795" font-family="monospace" font-size="13" letter-spacing="2">E-COMMERCE ELT / DATA FLOW</text>
+  <g fill="none" stroke="url(#wire)" stroke-width="2"><path d="M205 245H286"/><path d="M430 245H508"/><path d="M654 245H730"/><path d="M795 282v102H204v-100"/></g>
+  <g fill="#18221b" stroke="#52654c">
+    <rect x="54" y="204" width="151" height="82" rx="5"/><rect x="286" y="204" width="144" height="82" rx="5"/>
+    <rect x="508" y="204" width="146" height="82" rx="5"/><rect x="730" y="204" width="150" height="82" rx="5"/>
+    <rect x="360" y="367" width="240" height="66" rx="5"/>
+  </g>
+  <g fill="#d8ff75" font-family="monospace" font-size="12">
+    <text x="82" y="237">SOURCE</text><text x="313" y="237">ORCHESTRATE</text>
+    <text x="544" y="237">WAREHOUSE</text><text x="773" y="237">SERVE</text>
+    <text x="412" y="397">TRANSFORM + TEST</text>
+  </g>
+  <g fill="#eef2e9" font-family="Arial, sans-serif" font-size="17">
+    <text x="82" y="261">FakeStore API</text><text x="328" y="261">Airflow</text>
+    <text x="535" y="261">PostgreSQL</text><text x="758" y="261">FastAPI</text>
+    <text x="444" y="421">dbt models</text>
+  </g>
+  <g fill="#8f9b8e" font-family="monospace" font-size="10">
+    <text x="70" y="315">EXTRACT / LOAD</text><text x="313" y="315">DAILY DAG</text>
+    <text x="535" y="315">RAW + MARTS</text><text x="758" y="315">ANALYTICS API</text>
+    <text x="426" y="458">SCHEMA + QUALITY CHECKS</text>
+  </g>
+  <g fill="#d8ff75"><circle cx="205" cy="245" r="4"/><circle cx="430" cy="245" r="4"/><circle cx="654" cy="245" r="4"/><circle cx="795" cy="384" r="4"/></g>
+  <text x="50" y="484" fill="#667268" font-family="monospace" font-size="10" letter-spacing="1">DOCUMENTED PROJECT ARCHITECTURE</text>
+</svg>

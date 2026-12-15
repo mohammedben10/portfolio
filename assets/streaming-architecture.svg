@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14212a"/><stop offset="1" stop-color="#11161b"/></linearGradient>
+    <linearGradient id="wire"><stop stop-color="#72d8bd" stop-opacity=".3"/><stop offset=".5" stop-color="#72d8bd" stop-opacity=".9"/><stop offset="1" stop-color="#8eb8ff" stop-opacity=".4"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><rect width="1000" height="520" fill="url(#grid)"/>
+  <text x="50" y="58" fill="#9aa9b3" font-family="monospace" font-size="13" letter-spacing="2">KAFKA + SPARK / EVENT-TIME ANALYTICS</text>
+  <g fill="none" stroke="url(#wire)" stroke-width="2"><path d="M210 258H328"/><path d="m464 240 88-78h70"/><path d="m464 276 88 78h70"/><path d="M763 162h55"/><path d="M763 354h55"/></g>
+  <g fill="#18232a" stroke="#536875">
+    <rect x="56" y="218" width="154" height="80" rx="5"/><rect x="328" y="218" width="136" height="80" rx="5"/>
+    <rect x="622" y="122" width="141" height="80" rx="5"/><rect x="622" y="314" width="141" height="80" rx="5"/>
+    <rect x="818" y="122" width="131" height="80" rx="5"/><rect x="818" y="314" width="131" height="80" rx="5"/>
+  </g>
+  <g fill="#72d8bd" font-family="monospace" font-size="12"><text x="86" y="249">PRODUCE</text><text x="364" y="249">KAFKA</text><text x="650" y="153">STREAM</text><text x="652" y="345">BATCH</text><text x="847" y="153">WINDOWS</text><text x="849" y="345">PARITY</text></g>
+  <g fill="#edf1ee" font-family="Arial, sans-serif" font-size="16"><text x="79" y="276">Order events</text><text x="365" y="276">Topic: orders</text><text x="639" y="179">Spark Structured</text><text x="660" y="371">Spark job</text><text x="838" y="179">1-min totals</text><text x="833" y="371">Revenue summary</text></g>
+  <g fill="#91a2a9" font-family="monospace" font-size="10"><text x="76" y="321">SYNTHETIC ORDERS</text><text x="353" y="321">DURABLE LOG</text><text x="644" y="224">30s WATERMARK</text><text x="650" y="417">HISTORICAL CSV</text><text x="839" y="224">EVENT TIME</text><text x="840" y="417">RECONCILE</text></g>
+  <g fill="#72d8bd"><circle cx="210" cy="258" r="4"/><circle cx="464" cy="258" r="4"/><circle cx="552" cy="162" r="4"/><circle cx="552" cy="354" r="4"/><circle cx="763" cy="162" r="4"/><circle cx="763" cy="354" r="4"/></g>
+  <text x="50" y="484" fill="#66747c" font-family="monospace" font-size="10" letter-spacing="1">DOCUMENTED PROJECT ARCHITECTURE</text>
+</svg>

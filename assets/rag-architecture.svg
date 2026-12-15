@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211a2a"/><stop offset="1" stop-color="#14131a"/></linearGradient>
+    <linearGradient id="wire"><stop stop-color="#c5a6ff" stop-opacity=".2"/><stop offset=".5" stop-color="#c5a6ff" stop-opacity=".85"/><stop offset="1" stop-color="#80dbdb" stop-opacity=".45"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><rect width="1000" height="520" fill="url(#grid)"/>
+  <text x="50" y="58" fill="#a79caf" font-family="monospace" font-size="13" letter-spacing="2">ENTERPRISE RAG / GROUNDED ANSWERS</text>
+  <g fill="none" stroke="url(#wire)" stroke-width="2"><path d="M219 258H313"/><path d="M463 258H542"/><path d="M685 239 764 174"/><path d="M685 277 764 342"/></g>
+  <g fill="#221d2b" stroke="#66557b">
+    <rect x="55" y="215" width="164" height="86" rx="5"/><rect x="313" y="215" width="150" height="86" rx="5"/>
+    <rect x="542" y="215" width="143" height="86" rx="5"/><rect x="764" y="132" width="177" height="82" rx="5"/>
+    <rect x="764" y="301" width="177" height="82" rx="5"/>
+  </g>
+  <g fill="#c5a6ff" font-family="monospace" font-size="12"><text x="91" y="246">KNOWLEDGE</text><text x="348" y="246">INDEX</text><text x="575" y="246">RETRIEVE</text><text x="806" y="163">GENERATE</text><text x="811" y="332">RESPOND</text></g>
+  <g fill="#f0ecf4" font-family="Arial, sans-serif" font-size="16"><text x="95" y="274">Curated docs</text><text x="349" y="274">ChromaDB</text><text x="562" y="274">Relevant chunks</text><text x="805" y="190">Gemini + context</text><text x="790" y="359">Answer + citations</text></g>
+  <g fill="#a097aa" font-family="monospace" font-size="10"><text x="93" y="324">POLICY CORPUS</text><text x="355" y="324">EMBEDDINGS</text><text x="572" y="324">TOP-K SOURCES</text><text x="806" y="231">GROUNDED ONLY</text><text x="800" y="400">SOURCE FILES NAMED</text></g>
+  <g fill="#c5a6ff"><circle cx="219" cy="258" r="4"/><circle cx="463" cy="258" r="4"/><circle cx="685" cy="239" r="4"/><circle cx="685" cy="277" r="4"/></g>
+  <text x="50" y="484" fill="#716b78" font-family="monospace" font-size="10" letter-spacing="1">DOCUMENTED PROJECT ARCHITECTURE</text>
+</svg>
